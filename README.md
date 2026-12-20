@@ -1,8 +1,8 @@
 # Databel – Customer Churn Analysis (Tableau)
 
-**▶ Interactive dashboard:** [View on Tableau Public](https://public.tableau.com/views/DatabelCustomerChurnAnalysis_/ChurnAnalytics?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+**▶ Interactive dashboard:** [View on Tableau Public](https://public.tableau.com/views/DatabelCustomerChurnAnalysis_/ChurnAnalytics)
 
-Databel is a fictional telecom company from DataCamp's case study *Analyzing Customer Churn in Tableau* (2025). The goal: find out how many customers leave, why they leave, and which customer groups are most at risk. The dataset (6,687 customers) was provided by DataCamp and is not included in this repository.
+Databel is a fictional telecom company from DataCamp's case study *Analyzing Customer Churn in Tableau*. I built this while learning Tableau from scratch on DataCamp (January–April 2025). The goal: find out how many customers leave, why they leave, and which customer groups are most at risk. The dataset (6,687 customers) was provided by DataCamp and is not included in this repository.
 
 The analysis is a Tableau story with four dashboards.
 
